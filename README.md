@@ -21,7 +21,7 @@ Install dependencies:
 Start PHP's built-in development server from the `Public/` directory
 
 ```
-cd Public
+cd src/Public
 php -S localhost:8000 -t .
 ```
 
