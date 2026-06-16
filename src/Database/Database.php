@@ -33,8 +33,6 @@ class Database
 
     public function update(string $query, array $params): bool
     {
-        $stmt = $this->pdo->prepare($query);
-
-        return $stmt->execute($params);
+        return $this->pdo->prepare($query)->execute($params);
     }
 }
